@@ -1,0 +1,9 @@
+﻿# Text files
+*.md   text diff eol=lf
+*.ts   text diff eol=lf
+*.tsx  text diff eol=lf
+*.js   text diff eol=lf
+*.mjs  text diff eol=lf
+*.json text diff eol=lf
+*.css  text diff eol=lf
+*.html text diff eol=lf

@@ -48,7 +48,7 @@ Build a premium digital platform that combines:
 - Online Shopping
 - Custom Dress Consultation
 - Customer Engagement
-- AI Powered Assistance
+- Future AI Powered Assistance
 
 The application should represent the quality and craftsmanship of handloom products while providing a smooth and modern shopping experience.
 
@@ -184,7 +184,7 @@ Future versions may include:
 - Mobile Application
 - Progressive Web App (PWA)
 - International Shipping
-- Multi-language Support
+- Additional Languages Beyond Hindi and English
 - AI Stylist
 - Virtual Try-On
 - WhatsApp Commerce
